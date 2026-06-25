@@ -1,0 +1,65 @@
+/* Para todas as tags: zerar margin, zerar interno, limite da caixa é de toda borda. Tira os padrões do navegador. */
+/* Reset de CSS. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Outros - BODY */
+body {
+    display: flex;
+    flex-wrap: wrap;
+}
+/* Parte 1 - Cabeçalho */
+header {
+    display: flex;
+    width: 100%;
+    height: 20vh;
+}
+#div1 {
+    flex-grow: 2;
+    background-color: blue;
+}
+#div2 {
+    flex-grow: 1;
+    background-color: red;
+}
+
+/* Parte 2 - Principal */
+aside {
+    width: 30%;
+    background-color: blueviolet;
+    height: 60vh;
+}
+main {
+    width: 70%;
+    background-color: chartreuse;
+    height: 60vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+#div41 {
+    width: 40%;
+    height: 40%;
+    background-color: blanchedalmond;
+}
+#div42 {
+    width: 40%;
+    height: 40%;
+    background-color: cadetblue;
+}
+#div43 {
+    width: 80%;
+    height: 40%;
+    background-color: cornflowerblue;
+}
+
+/* Parte 3 - Footer */
+footer {
+    width: 100%;
+    height: 20vh;
+    background-color: chocolate;
+}
